@@ -320,6 +320,7 @@ PLATFORMS
 
 DEPENDENCIES
   github-pages (~> 232)
+  jekyll-theme-dinky (= 0.2.0)
 
 BUNDLED WITH
    2.5.3
