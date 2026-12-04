@@ -1,5 +1,6 @@
-# dataspace-retirement
+# DataSpace Retirement
 Information about the disposition of the content formerly in the DataSpace repository
+(`https://dataspace.princeton.edu/`)
 
 ## Migrated Content
 
