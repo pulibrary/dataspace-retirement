@@ -1,0 +1,7 @@
+theme: jekyll-theme-dinky
+url: https://pulibrary.github.io/dataspace-retirement/
+repository: pulibrary/dataspace-retirement
+timezone: America/New_York
+title: DataSpace Retirement
+baseurl: "/dataspace-retirement"
+github_username: pulibrary
